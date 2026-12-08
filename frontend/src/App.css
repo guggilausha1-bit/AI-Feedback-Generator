@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f8fc;
+  color: #171725;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8%;
+  background: white;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.login-btn {
+  padding: 10px 22px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: calc(100vh - 75px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 70px 8%;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.tagline {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 58px;
+  line-height: 1.08;
+  margin-bottom: 25px;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #666666;
+  margin-bottom: 35px;
+}
+
+.start-btn {
+  padding: 15px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #171725;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.preview-card {
+  width: 390px;
+  padding: 25px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.ai-badge {
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #eeeeff;
+  font-size: 12px;
+}
+
+.question {
+  margin-bottom: 25px;
+}
+
+.question p {
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.stars {
+  font-size: 22px;
+  letter-spacing: 5px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.options span {
+  padding: 10px;
+  border: 1px solid #eeeeee;
+  border-radius: 7px;
+}
+
+.input-box {
+  padding: 15px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  color: #999999;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .preview-card {
+    width: 100%;
+    max-width: 390px;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+}

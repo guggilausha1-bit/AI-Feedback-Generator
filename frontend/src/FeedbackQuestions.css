@@ -1,0 +1,88 @@
+.feedback-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f5f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.feedback-card {
+  width: 100%;
+  max-width: 700px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.feedback-card h1 {
+  margin: 0 0 10px;
+  font-size: 32px;
+  text-align: center;
+}
+
+.feedback-card > p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 35px;
+}
+
+.feedback-question {
+  margin-bottom: 30px;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+}
+
+.feedback-question label {
+  display: block;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.rating {
+  display: flex;
+  gap: 8px;
+}
+
+.rating button {
+  border: none;
+  background: transparent;
+  color: #ccc;
+  font-size: 32px;
+  cursor: pointer;
+  padding: 5px;
+  display: inline-block;
+}
+
+.rating button.selected {
+  color: #f5b301;
+}
+
+.rating button:hover {
+  color: #f5b301;
+  transform: scale(1.15);
+}
+
+.rating button:hover {
+  transform: scale(1.15);
+}
+
+.submit-feedback {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #111827;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-feedback:hover {
+  opacity: 0.9;
+}
+
